@@ -1,0 +1,5 @@
+# md5, sha256 from https://pypi.org/pypi/pfzy/json
+md5  fe5314b42eae239bbe47c013243a2175  pfzy-0.3.4.tar.gz
+sha256  717ea765dd10b63618e7298b2d98efd819e0b30cd5905c9707223dceeb94b3f1  pfzy-0.3.4.tar.gz
+# Locally computed sha256 checksums
+sha256  4d9a60dd87cdddc5c31fe906f7c5e6594a8d1c8fb7cb539cd4833c2ca122b5ff  LICENSE

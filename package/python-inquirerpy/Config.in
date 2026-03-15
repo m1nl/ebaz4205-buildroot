@@ -1,0 +1,9 @@
+config BR2_PACKAGE_PYTHON_INQUIRERPY
+	bool "python-inquirerpy"
+	select BR2_PACKAGE_PYTHON_PROMPT_TOOLKIT
+	select BR2_PACKAGE_PYTHON_PFZY
+	help
+	  Python port of Inquirer.js (A collection of common
+	  interactive command-line user interfaces)
+
+	  https://github.com/kazhala/InquirerPy/
