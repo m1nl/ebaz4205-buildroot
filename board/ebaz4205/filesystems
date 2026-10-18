@@ -1,0 +1,3 @@
+# Try VFAT before the legacy MSDOS driver to preserve long FAT filenames.
+vfat
+ext4
