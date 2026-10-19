@@ -1,0 +1,5 @@
+# md5, sha256 from https://pypi.org/pypi/pyfftw/json
+md5  ab11539ce35d753cab1ba72cb2b9b437  pyfftw-0.15.1.tar.gz
+sha256  bbcde6d40d165e1cbaf12dde062ebfebe9e43394cac8c166e699ba2c9a4b0461  pyfftw-0.15.1.tar.gz
+# Locally computed sha256 checksums
+sha256  cdd1373cf6a9c06e94663baff9cd6b50d312ee63408e5001d2b6de509947ebdf  LICENSE.txt

@@ -27,6 +27,14 @@ PYTHON_NUMPY_CONF_ENV += \
 PYTHON_NUMPY_NINJA_ENV += \
 	PYTHONPATH="$(@D)/vendored-meson/meson:$(PYTHON3_PATH)"
 
+PYTHON_NUMPY_CONF_OPTS += -Dcpu-baseline="neon" -Dcpu-dispatch="neon_fp16"
+
+PYTHON_NUMPY_CFLAGS = $(TARGET_CFLAGS)
+PYTHON_NUMPY_CXXFLAGS = $(TARGET_CXXFLAGS)
+
+PYTHON_NUMPY_CFLAGS += -O3 -ftree-vectorize -funsafe-math-optimizations
+PYTHON_NUMPY_CXXFLAGS += -O3 -ftree-vectorize -funsafe-math-optimizations
+
 ifeq ($(BR2_PACKAGE_LAPACK),y)
 PYTHON_NUMPY_DEPENDENCIES += lapack
 PYTHON_NUMPY_CONF_OPTS += -Dlapack=lapack
